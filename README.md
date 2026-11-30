@@ -10,7 +10,7 @@ This project aims to forecast the energy consumption of a residence located in t
 
 MANET Catherine<br> 
 - Time separation of the dataset
-- Simple regression and random forest
+- 
 COLLARD Romane<br>
 - Data Preprocessing
 - 
