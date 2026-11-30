@@ -9,7 +9,11 @@ This project aims to forecast the energy consumption of a residence located in t
 ### Contributors
 
 MANET Catherine<br> 
+- Time separation of the dataset
+- Simple regression and random forest
 COLLARD Romane<br>
+- Data Preprocessing
+- 
 Year 2 - BSc Data Science for Responsible Business 
 
 ---
