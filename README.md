@@ -13,6 +13,7 @@ MANET Catherine<br>
 - Random Forest
 - Saving models
 - User interface (webui) 
+<br>
 COLLARD Romane<br>
 - Data transformation
 - Data Preprocessing
