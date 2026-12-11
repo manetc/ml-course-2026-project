@@ -13,7 +13,8 @@ We also had issues with non numeric features such as raw timestamps (`date`) and
 
 ### What choices
 
-Fiest of all, we checked for missing values, using `.info()` and `.isnull().sum()`, which confirmed no missing values across all 19 columns, eliminating the need for imputation
+First of all, we checked for missing values, using `.info()` and `.isnull().sum()`, which confirmed no missing values across all 19 columns, eliminating the need for imputation
+We choosed to remove the columns 'apparent_power, 'power_factor' and 'current' because they where higly correlated to our target variable. Keeping them could make the model rely too much on variables directly related to the target, resulting in unrealistically high performance.
 Our data was collected every minute which made a lot of points similar therefore, we decided to separate our data per day, then per 6 hours slots which made our dataset too small, then per hour to only have 24 data points per day.
 
 Therefore, after testing daily and 6-hour slots (which both severely reduced our dataset and made it too small), we aggregated using teh first observation of each hour.
