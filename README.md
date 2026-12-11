@@ -13,12 +13,13 @@ MANET Catherine<br>
 - Random Forest
 - Saving models
 - User interface (webui) 
-<br>
+
 COLLARD Romane<br>
 - Data transformation
 - Data Preprocessing
 - Xgboost model 
 - Catboost model
+
 Year 2 - BSc Data Science for Responsible Business 
 
 ---
