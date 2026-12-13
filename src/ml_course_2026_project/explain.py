@@ -12,18 +12,6 @@ def rf_feat_importance(model, df):
     return feat_importance.sort_values("imp", ascending=False)
 
 
-def rf_unfolded_feat_importance(model, df):
-    feat_importance = pd.DataFrame(
-        {
-            "cols": df.columns,
-            "imp": model.feature_importances_,
-        }
-    )
-    for i, tree in enumerate(model.estimators_):
-        feat_importance["imp_" + str(i)] = tree.feature_importances_
-    return feat_importance.sort_values("imp", ascending=False)
-
-
 def tree_feature_importance(model, normalize=True):
     left_c = model.tree_.children_left
     right_c = model.tree_.children_right
