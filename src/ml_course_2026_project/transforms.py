@@ -47,12 +47,6 @@ def add_date_columns(df: pd.DataFrame, fields: list[str], drop: bool = True) -> 
     return df
 
 
-def is_date(x: pd.Series) -> bool:
-    """
-    Assert whether a pandas Series is of dtype np.datetime64.
-    """
-    return np.issubdtype(x.dtype, np.datetime64)
-
 
 def change_columns_from_str_to_categorical(df: pd.DataFrame) -> pd.DataFrame:
     """
@@ -66,17 +60,6 @@ def change_columns_from_str_to_categorical(df: pd.DataFrame) -> pd.DataFrame:
             df[n] = c.astype("category").cat.as_ordered()
     return df
 
-
-def apply_cats(df: pd.DataFrame, trn: pd.DataFrame) -> None:
-    """
-    Changes any columns of strings in df into categorical variables using trn as
-    a template for the category codes.
-    """
-    for n, c in df.items():
-        if (n in trn.columns) and (trn[n].dtype.name == "category"):
-            df[n] = c.astype("category").cat.as_ordered()
-            df[n].cat.set_categories(trn[n].cat.categories, ordered=True, inplace=True)
-    return
 
 
 def fix_missing(df: pd.DataFrame, col: pd.Series, name: str, na_dict: dict) -> dict:
